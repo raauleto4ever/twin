@@ -1,264 +1,261 @@
-
-<div class="page">
-  <header class="topbar">
-    <span>twin >|< </span>
-    <span>hecho con cariño </span>
-  </header>
-
-  <main>
-    <section class="hero">
-      <div class="hero-content">
-        <p class="eyebrow">un pequeño detalle para ti</p>
-        <h1>twin<span class="dot">.</span></h1>
-        <h2>Para los días buenos y los que no lo son tanto.</h2>
-        <p class="intro">Algunas canciones para los días ruidosos, los tranquilos y todo lo que hay en medio. No hace falta encontrar las palabras correctas. Ponle play cuando quieras.</p>
-        <a class="explore" href="#playlist">escucha un poquito <span>↓</span></a>
-      </div>
-      <div class="image-caption">donde sea que te encuentre el día</div>
-    </section>
-
-    <section id="playlist" class="music-section">
-      <div class="section-label">01 — las canciones</div>
-      <div class="music-content">
-        <div class="music-heading">
-          <p class="eyebrow">cuando quieras</p>
-          <h2>una playlist<br><em>para ti.</em></h2>
-          <p>Una pequeña colección, elegida con cariño.</p>
-        </div>
-
-        <div class="player">
-          <iframe
-            src="https://open.spotify.com/embed/playlist/6dhfyNxQdTj8KzZEZdnYZE?utm_source=generator&theme=0"
-            width="100%"
-            height="352"
-            frameborder="0"
-            allowfullscreen=""
-            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-            loading="lazy">
-          </iframe>
-          <a class="spotify-link" target="_blank" rel="noopener noreferrer" href="https://open.spotify.com/playlist/6dhfyNxQdTj8KzZEZdnYZE">
-            Abrir en Spotify <span>↗</span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <section class="reminder">
-      <p class="section-label">02 —  un recordatorio</p>
-      <span class="little-star"></span>
-      <h2>siempre<span>.</span></h2>
-      <p>Para los días en los que todo se siente sencillo, y también para los que no. No tienes que resolverlo todo de una sola vez.</p>
-    </section>
-  </main>
-
-  <footer>
-    <span>twin.</span>
-    <span>creativo: raauleto4ever</span>
-  </footer>
-</div>
-
+<link rel="stylesheet" href="./style.css">
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="theme-color" content="#050f25" />
+<meta name="description" content="twin. Un pequeño lugar para los días buenos y los que no lo son tanto." />
+<title>twin. — un lugarcito para ti</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap" rel="stylesheet" />
 <style>
-  @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap');
-
-  * { box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
-  body {
-    margin: 0;
-    background: #071323;
-    color: #f2f3f5;
-    font-family: 'DM Sans', sans-serif;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: inherit; text-decoration: none; }
-  .topbar {
-    position: absolute;
-    z-index: 2;
-    top: 0;
-    left: 0;
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    padding: 30px 6%;
-    font-family: 'Cormorant Garamond', serif;
-    font-size: 17px;
-    letter-spacing: .025em;
-    color: #e0e7ef;
-  }
-  .hero {
-    min-height: 820px;
-    height: 100vh;
-    position: relative;
-    display: flex;
-    align-items: center;
-    padding: 100px 12%;
-    background:
-  linear-gradient(90deg, rgba(3,11,25,.88) 0%, rgba(4,15,30,.48) 48%, rgba(4,13,27,.08) 100%),
-  url('https://images.unsplash.com/photo-1620473564823-8baf403595a9?auto=format&fit=crop&w=2000&q=90')
-  center 55% / cover no-repeat;
-  }
-  .hero-content { max-width: 710px; }
-  .eyebrow {
-    font-family: 'Cormorant Garamond', serif;
-    font-style: italic;
-    color: #b8cbdf;
-    font-size: 23px;
-    margin: 0 0 26px;
-  }
-  h1 {
-    font-size: clamp(110px, 19vw, 260px);
-    letter-spacing: -.105em;
-    line-height: .85;
-    font-weight: 500;
-    margin: 0 0 44px -14px;
-  }
-  .dot, .reminder h2 span { color: #8bb4e4; }
-  .hero h2 {
-    font-size: clamp(23px, 3vw, 38px);
-    font-weight: 400;
-    letter-spacing: -.055em;
-    max-width: 550px;
-    line-height: 1.2;
-    margin: 0 0 24px;
-  }
-  .intro {
-    max-width: 480px;
-    font-size: 14px;
-    line-height: 1.9;
-    color: #c2cfdd;
-    font-weight: 300;
-  }
-  .explore {
-    display: inline-flex;
-    align-items: center;
-    gap: 55px;
-    font-size: 12px;
-    letter-spacing: .06em;
-    padding: 18px 0;
-    margin-top: 35px;
-    border-bottom: 1px solid #8daecb;
-  }
-  .explore span { font-size: 22px; }
-  .image-caption {
-    position: absolute;
-    right: 6%;
-    bottom: 38px;
-    font: italic 18px 'Cormorant Garamond', serif;
-    color: #c1d0e0;
-  }
-  .music-section {
-    padding: 110px 12% 140px;
-    background: #0a192c;
-  }
-  .section-label {
-    font: 15px 'Cormorant Garamond', serif;
-    letter-spacing: .06em;
-    color: #91aac5;
-  }
-  .music-content {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-    gap: 9%;
-    margin-top: 80px;
-  }
-  .music-heading h2 {
-    font-weight: 400;
-    font-size: clamp(55px, 6.4vw, 95px);
-    line-height: .98;
-    letter-spacing: -.075em;
-    margin: 0 0 30px;
-  }
-  .music-heading h2 em {
-    font-family: 'Cormorant Garamond', serif;
-    letter-spacing: -.04em;
-    font-weight: 400;
-    color: #a7c7e8;
-  }
-  .music-heading > p:last-child {
-    font-size: 14px;
-    color: #a8b9cb;
-    font-weight: 300;
-    line-height: 1.8;
-  }
-  .player iframe {
-    display: block;
-    border-radius: 12px;
-    border: 0;
-  }
-  .spotify-link {
-    display: flex;
-    justify-content: space-between;
-    border-bottom: 1px solid #627b99;
-    padding: 24px 4px;
-    margin-top: 17px;
-    font-size: 13px;
-    letter-spacing: .02em;
-  }
-  .spotify-link span { font-size: 21px; }
-  .reminder {
-    min-height: 610px;
-    background: #d3deeb;
-    color: #142a43;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    padding: 90px 25px;
-  }
-  .reminder .section-label { color: #526d8a; }
-  .little-star {
-    color: #7896b8;
-    font-size: 32px;
-    margin: 40px 0 0;
-  }
-  .reminder h2 {
-    font-weight: 400;
-    font-size: clamp(90px, 13vw, 175px);
-    letter-spacing: -.1em;
-    margin: 0;
-    line-height: 1.2;
-  }
-  .reminder h2 span { color: #7196c0; }
-  .reminder > p:last-child {
-    max-width: 445px;
-    color: #445b74;
-    font-size: 14px;
-    line-height: 2;
-    font-weight: 400;
-  }
-  footer {
-    padding: 42px 6%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    color: #95abc4;
-  }
-  footer span:first-child {
-    color: #edf2f7;
-    font-size: 27px;
-    letter-spacing: -.07em;
-  }
-  footer span:last-child {
-    font: italic 17px 'Cormorant Garamond', serif;
-  }
-  @media (max-width: 750px) {
-    .topbar { padding: 25px 7%; font-size: 14px; }
-    .hero {
-      height: auto;
-      min-height: 780px;
-      padding: 130px 9% 115px;
-      background-position: 56% center;
-    }
-    h1 { margin-left: -7px; }
-    .image-caption { right: 9%; bottom: 35px; }
-    .music-section { padding: 80px 8% 100px; }
-    .music-content {
-      grid-template-columns: 1fr;
-      gap: 50px;
-      margin-top: 65px;
-    }
-    .reminder { min-height: 520px; }
-    footer { gap: 25px; padding: 32px 8%; }
-  }
+:root{--bg:#050f25;--bg2:#0a1f43;--light:#edf7ff;--muted:#a3bdda;--blue:#378fff;--aqua:#68caff;--lav:#8abfff;--line:rgba(95,167,255,.23)}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--light);font-family:'DM Sans',sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}::selection{background:#7ca8d4;color:#071021}
+.site{overflow:hidden;position:relative;background:radial-gradient(ellipse at 73% 15%,#123b74 0%,transparent 44%),radial-gradient(ellipse at 13% 68%,#071c40 0%,transparent 44%),#050f25} .site:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:20;opacity:.15;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.68' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.23'/%3E%3C/svg%3E")}
+.nav{position:relative;z-index:4;max-width:1460px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:28px 6%;gap:18px}.brand{font-size:27px;letter-spacing:-.095em;font-weight:600}.brand span{color:var(--aqua)}.nav-right{display:flex;align-items:center;gap:34px}.nav-right a{font-size:12px;letter-spacing:.08em;color:#c8d8ed}.nav-right a:hover{color:white}.signal{display:flex;align-items:center;gap:9px;font:10px 'DM Mono',monospace;color:#8fc5ff;letter-spacing:.06em}.signal:before{content:"";width:6px;height:6px;background:#4caaff;border-radius:50%;box-shadow:0 0 14px #368fff}
+.hero{position:relative;max-width:1460px;margin:0 auto;min-height:720px;padding:72px 6% 120px;display:grid;grid-template-columns:.95fr 1.05fr;align-items:center;gap:20px}.hero:after{content:"";position:absolute;left:6%;right:6%;bottom:0;height:1px;background:var(--line)}
+.eyebrow{display:flex;align-items:center;gap:14px;font:11px 'DM Mono',monospace;letter-spacing:.16em;text-transform:uppercase;color:#a6c6ec}.eyebrow:before{content:"";color:var(--aqua);font-size:16px}.hero h1{font-size:clamp(100px,13vw,190px);line-height:.9;letter-spacing:-.105em;font-weight:500;margin:28px 0 22px}.hero h1 span{color:#6db5ff}.hero h2{font:italic 400 clamp(24px,2.8vw,39px)/1.24 'Playfair Display',serif;max-width:520px;letter-spacing:-.03em;margin:0 0 28px}.hero-description{font-size:14px;line-height:1.95;color:var(--muted);max-width:450px;font-weight:300;margin-bottom:36px}.hero-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}.primary-btn{display:inline-flex;align-items:center;gap:32px;padding:15px 21px;border:1px solid rgba(200,226,255,.45);border-radius:999px;background:rgba(160,196,234,.09);font-size:12px;font-weight:500;transition:.25s}.primary-btn:hover{background:rgba(160,196,234,.21);transform:translateY(-2px)}.ghost{font:11px 'DM Mono',monospace;color:#9bacbf}.ghost:hover{color:white}
+.flower-wrap{position:relative;min-width:0;align-self:stretch;display:flex;align-items:center;justify-content:center;min-height:610px}.flower-aura{position:absolute;width:min(90%,550px);aspect-ratio:1;background:radial-gradient(circle,rgba(31,112,255,.30) 0,rgba(36,104,229,.10) 39%,transparent 69%);border-radius:50%}.flower-orbit{position:absolute;width:min(93%,550px);aspect-ratio:1;border:1px solid rgba(58,139,255,.22);border-radius:50%;transform:rotate(-20deg) scaleY(.85)}.flower-orbit:before{content:"";position:absolute;inset:9%;border:1px dashed rgba(58,139,255,.16);border-radius:50%}.flower-wrap canvas{display:block;position:relative;max-width:100%;width:690px;height:630px;filter:drop-shadow(0 0 15px rgba(37,134,255,.38))}.flower-tag{position:absolute;bottom:6%;left:6%;font:10px 'DM Mono',monospace;letter-spacing:.11em;color:#82a3c4}.flower-tag strong{display:block;color:#d6e9ff;font-weight:400;margin-bottom:8px}.flower-side{position:absolute;right:0;top:21%;writing-mode:vertical-rl;font:10px 'DM Mono',monospace;letter-spacing:.15em;color:#7493b7}
+.marquee{border-bottom:1px solid var(--line);padding:18px 6%;display:flex;align-items:center;justify-content:center;gap:20px;color:#7799be;font:10px 'DM Mono',monospace;letter-spacing:.23em;text-transform:uppercase}.marquee .star{color:#66bbff}
+.section{max-width:1320px;margin:auto;padding:128px 6%}.section-top{font:11px 'DM Mono',monospace;color:#8da9ca;letter-spacing:.12em}.music-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:12%;align-items:center;margin-top:64px}.music h2{font:400 clamp(55px,6.5vw,99px)/1.03 'Playfair Display',serif;letter-spacing:-.065em;margin:20px 0 22px}.music h2 em{font-weight:400;color:#72b8ff}.music p{font-size:14px;line-height:1.95;color:#adbfd6;max-width:390px}.little-note{margin-top:52px;max-width:350px;padding:20px 0;border-top:1px solid var(--line);display:flex;gap:12px;align-items:start;font:italic 20px/1.4 'Playfair Display',serif;color:#d3deec}.little-note span{color:#66bbff;font-size:18px}.player-shell{padding:17px;background:linear-gradient(145deg,rgba(188,221,255,.11),rgba(109,143,206,.04));border:1px solid rgba(188,221,255,.20);border-radius:22px;box-shadow:0 25px 70px rgba(0,0,0,.15)}.player-top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:0 3px 13px;font:10px 'DM Mono',monospace;letter-spacing:.1em;color:#a9c4e0}.player-top .dots{color:#6ebaff;letter-spacing:.28em}.player-shell iframe{display:block;border:0;border-radius:13px;width:100%;height:352px}.spotify{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:22px 6px 7px;font-size:13px;color:#e6f1ff}.spotify:hover{color:#66bbff}
+.message{position:relative;text-align:center;min-height:520px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:100px 7%;background:radial-gradient(ellipse at 50% 65%,rgba(31,111,236,.24),transparent 55%),linear-gradient(180deg,#081a35,#0b2952)}.message:before,.message:after{content:"✧";position:absolute;color:#91b8ec;font-size:26px;opacity:.7}.message:before{left:15%;top:28%}.message:after{right:16%;bottom:25%}.message .eyebrow:before{display:none}.message h2{font:italic 400 clamp(61px,10vw,133px)/1.15 'Playfair Display',serif;letter-spacing:-.07em;margin:26px 0 18px}.message h2 span{color:#70b5ff}.message p{font-size:14px;line-height:2;color:#c1d0e1;max-width:475px;margin:0}.signature{font:italic 21px 'Playfair Display',serif;color:#8fc5ff;margin-top:34px}
+.footer{padding:29px 6%;max-width:1460px;margin:auto;display:flex;justify-content:space-between;gap:22px;align-items:center}.footer .brand{font-size:24px}.footer small{font:10px 'DM Mono',monospace;letter-spacing:.06em;color:#819dbe}.footer a{font:11px 'DM Mono',monospace;color:#a7c7eb}
+@media(max-width:850px){.hero{grid-template-columns:1fr;padding-top:45px;padding-bottom:95px;gap:5px}.hero-copy{position:relative;z-index:2}.hero h1{font-size:clamp(105px,24vw,170px)}.flower-wrap{min-height:460px;margin:-10px 0 0}.flower-wrap canvas{width:100%;height:490px}.flower-tag{left:2%;bottom:2%}.flower-side{right:2%;top:18%}.music-grid{grid-template-columns:1fr;gap:37px}.section{padding:95px 7%}.little-note{margin-top:32px}.nav{padding:22px 7%}.nav-right{gap:18px}}
+@media(max-width:520px){.nav-right a{display:none}.hero{padding:40px 7% 73px}.hero h1{margin-top:21px;font-size:clamp(96px,26vw,140px)}.hero h2{font-size:28px}.hero-description{font-size:13px}.flower-wrap{min-height:340px;margin:0 -7%}.flower-wrap canvas{height:390px}.flower-side{display:none}.flower-tag{bottom:0;left:9%}.marquee{gap:12px;font-size:8px;letter-spacing:.12em}.section{padding:84px 7%}.music h2{font-size:60px}.message{min-height:480px}.message h2{font-size:80px}.footer{padding:24px 7%}.footer small{max-width:170px;text-align:right;line-height:1.7}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
+</head>
+<body>
+<div class="site">
+<header class="nav"><a class="brand" href="#inicio" aria-label="Inicio twin">twin<span>.</span></a><div class="nav-right"><div class="signal">un pequeño rincón</div><a href="#playlist">las canciones ↗</a></div></header>
+<main>
+<section class="hero" id="inicio">
+  <div class="hero-copy"><div class="eyebrow">♡ una cosita para ti</div><h1>twin<span>.</span></h1><h2>Para los días bonitos<br>y los que pesan un poquito más.</h2><p class="hero-description">Un lugarcito hecho de canciones, cielos azules y pequeños recordatorios. No tienes que encontrar las razones perfectas. Solo estar aquí, cuando quieras♡.</p><div class="hero-actions"><a class="primary-btn" href="#playlist">escuchar la playlist <span aria-hidden="true">↗</span></a><a class="ghost" href="#lirio">descubre el lirio ↓</a></div></div>
+  <div class="flower-wrap" id="lirio"><div class="flower-aura"></div><div class="flower-orbit"></div><canvas id="lily" role="img" aria-label="Ramo de seis lirios azules luminosos con un moño ASCII, girando suavemente en tres dimensiones"></canvas><div class="flower-tag"><strong>LILY'S / BLUE BOUQUET</strong>lirios azules que no se marchitan nunca</div><div class="flower-side">lily bouquet ♡ made with care</div></div>
+</section>
+<div class="marquee"><span>para los días tranquilos</span><span class="star"></span><span>y para todos los demás</span><span class="star"></span><span>tambien</span></div>
+<section class="section music" id="playlist"><div class="section-top">01 / UN PEQUEÑO SOUNDTRACK♡</div><div class="music-grid"><div><h2>una playlist<br><em>para ti.</em></h2><p>Algunas canciones se sienten como compañía. Elegí estas pensando en los días en los que todo va bien y también en los que hace falta un poquito de calma.</p><div class="little-note"><span></span> ponte cómoda, esto no tiene prisa.</div></div><div class="player-shell"><div class="player-top"><span>NOW PLAYING / TWIN</span><span class="dots">● ● ●</span></div><iframe title="Playlist twin en Spotify" src="https://open.spotify.com/embed/playlist/6dhfyNxQdTj8KzZEZdnYZE" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" allowfullscreen></iframe><a class="spotify" href="https://open.spotify.com/playlist/6dhfyNxQdTj8KzZEZdnYZE" target="_blank" rel="noopener noreferrer">abrir en Spotify <span aria-hidden="true">↗</span></a></div></div></section>
+<section class="message"><div class="eyebrow">02 / UN RECORDATORIO</div><h2>siempre<span>.</span></h2><p>Para cuando el mundo se sienta ligero, y también para cuando no tanto. No tienes que resolverlo todo hoy. Ojalá estas canciones puedan hacerte compañía siempre.</p><div class="signature">con cariño, twin ♡</div></section>
+</main>
+<footer class="footer"><a href="#inicio" class="brand">twin<span>.</span></a><small>hecho por raaulito♡</small><a href="#inicio">volver arriba ↑</a></footer>
+</div>
+<script>
+(() => {
+  const canvas = document.getElementById('lily');
+  const ctx = canvas.getContext('2d');
+  if (!ctx) return;
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const points = [];
+  const TAU = Math.PI * 2;
+  const PERIOD_MS = 25000; // Cambia a 30000 para una vuelta cada 30 segundos.
+  const push = (x,y,z,type,lum=1,flower=0,edge=0) => points.push({x,y,z,type,lum,flower,edge});
+
+  // Seis flores alrededor de un volumen circular, no en un plano frontal.
+  // Cada flor mira hacia el EXTERIOR del ramo: siempre hay flores visibles.
+  const blossoms = [
+    {az:-1.95, r:1.95, h:1.04, size:.77, lift:-.14},
+    {az:-.95, r:1.66, h:2.15, size:.89, lift:.18},
+    {az: .05, r:1.48, h:2.40, size:.96, lift:.04},
+    {az:1.10, r:1.88, h:1.72, size:.88, lift:.14},
+    {az:2.22, r:2.00, h:.74, size:.77, lift:-.12},
+    {az:3.20, r:1.46, h:1.95, size:.86, lift:.12}
+  ];
+  blossoms.forEach((f,k) => {
+    const fx = Math.sin(f.az)*f.r;
+    const fz = Math.cos(f.az)*f.r;
+    const cy = Math.cos(f.az), sy = Math.sin(f.az);
+    // Apunta cada flor hacia afuera; inclinación individual sin perder perspectiva.
+    function local(x,y,z) {
+      const y1 = y*Math.cos(f.lift)-z*Math.sin(f.lift);
+      const z1 = y*Math.sin(f.lift)+z*Math.cos(f.lift);
+      return [fx+(x*cy+z1*sy)*f.size,
+              f.h+y1*f.size,
+              fz+(-x*sy+z1*cy)*f.size];
+    }
+    for(let petal=0;petal<6;petal++) {
+      const a=petal*TAU/6+.25;
+      for(let i=1;i<=22;i++) {
+        const t=i/22;
+        const width=.65*Math.pow(Math.sin(Math.PI*t),.78);
+        for(let j=-6;j<=6;j++) {
+          const u=j/6;
+          const rad=.16+1.37*t;
+          const x=Math.cos(a)*rad-Math.sin(a)*width*u;
+          const y=Math.sin(a)*rad+Math.cos(a)*width*u;
+          // Cuenco profundo + pétalo doblado hacia fuera; ambas caras visibles.
+          const cupped=.51*Math.sin(Math.PI*t)-.95*t*t+.60*u*u;
+          for(const back of [false,true]) {
+            const z=cupped+(back?-.25:.14)+.09*Math.sin(3*u+t*TAU);
+            const [px,py,pz]=local(x,y,z);
+            push(px,py,pz,0,Math.max(.23,1-.27*Math.abs(u)-.11*t-(back?.14:0)),k,Math.abs(u)>.82?1:0);
+          }
+        }
+      }
+    }
+    // Estambres salientes: realmente ocupan el espacio, no están dibujados en 2D.
+    for(let a=0;a<6;a++) {
+      const dir=a*TAU/6+.45;
+      for(let i=0;i<=17;i++) {
+        const t=i/17;
+        const [x,y,z]=local(Math.cos(dir)*(.15+.45*t),Math.sin(dir)*(.15+.45*t),.2+1.38*t);
+        push(x,y,z,t>.78?2:1,1,k);
+      }
+    }
+    // Tallos que convergen hacia el nudo central.
+    for(let i=0;i<=100;i++) {
+      const t=i/100;
+      const bend=t*t*(3-2*t);
+      const x=fx*(1-bend)*.87;
+      const y=f.h+(-4.35-f.h)*t;
+      const z=fz*(1-bend)*.87;
+      for(const offset of [-.07,.07]) push(x+offset,y,z-offset,3,.59,k);
+    }
+    // Hojas alternadas en distintos planos, visibles desde cualquier lado.
+    for(let leaf=0;leaf<2;leaf++) {
+      const base=.55+leaf*.16;
+      const direction=f.az+(leaf===0?1.05:-1.18);
+      const ox=Math.sin(direction),oz=Math.cos(direction);
+      for(let i=0;i<=28;i++) {
+        const t=i/28;
+        const broad=.42*Math.sin(Math.PI*t);
+        for(let j=-3;j<=3;j++) {
+          const u=j/3;
+          const bx=fx*(1-base)*.87, bz=fz*(1-base)*.87;
+          const sideways=Math.cos(direction)*broad*u;
+          const sidewaysZ=-Math.sin(direction)*broad*u;
+          push(bx+ox*1.35*t+sideways,
+               f.h+(-4.35-f.h)*base+.5*t+.18*broad*u,
+               bz+oz*1.35*t+sidewaysZ,4,.56+.24*(1-Math.abs(u)),k);
+        }
+      }
+    }
+  });
+
+  // Moño envolvente (cuatro direcciones): no desaparece al mirarlo por detrás.
+  // La geometría del lazo se hace en coordenadas locales y se rota alrededor del ramo.
+  const tieY=-3.14;
+  function bowPoint(x,y,z,az,type,light=1) {
+    const ca=Math.cos(az),sa=Math.sin(az);
+    push(x*ca+z*sa,y,-x*sa+z*ca,type,light);
+  }
+  // Cinta que ciñe los tallos, completa los 360°.
+  for(let i=0;i<90;i++) {
+    const a=TAU*i/90;
+    for(let j=-3;j<=3;j++) {
+      const u=j/3;
+      push(.37*Math.sin(a),tieY+u*.24,.37*Math.cos(a),7,.83+.12*Math.cos(a));
+    }
+  }
+  for(let side=0;side<4;side++) {
+    const facing=side*TAU/4;
+    for(const sign of [-1,1]) {
+      // Dos orejas tridimensionales por cara con ancho, pliegues y volumen.
+      for(let i=0;i<64;i++) {
+        const a=TAU*i/64;
+        const loopX=sign*(.34+.68*(1+Math.cos(a))/2);
+        const loopY=tieY+.49*Math.sin(a);
+        for(let j=-3;j<=3;j++) {
+          const u=j/3;
+          bowPoint(loopX+sign*.13*u,loopY+.12*u*Math.cos(a),
+                   .49+.20*Math.sin(a)+.16*u*u,facing,5,.74+.22*Math.cos(a));
+        }
+      }
+      // Colas que caen, con una torcedura leve que revela el volumen.
+      for(let i=0;i<=42;i++) {
+        const t=i/42;
+        for(let j=-3;j<=3;j++) {
+          const u=j/3;
+          bowPoint(sign*(.23+.60*t+.12*Math.sin(4*t))+.16*u,
+                   tieY-.16-1.00*t+.15*Math.sin(4*t),
+                   .44+.13*Math.cos(4*t)+u*.09,
+                   facing,6,.8-.2*Math.abs(u));
+        }
+      }
+    }
+    // Nudo brillante para cada orientación.
+    for(let a=0;a<32;a++) {
+      const theta=TAU*a/32;
+      for(let j=-3;j<=3;j++) {
+        const u=j/3;
+        bowPoint(.19*Math.cos(theta),tieY+.17*Math.sin(theta),.56+.11*u,facing,7,1);
+      }
+    }
+  }
+
+  let w=640,h=610,dpr=1,visible=true,raf=0;
+  let elapsed=0,previousTime=null,lastDraw=0;
+  function resize() {
+    const rect=canvas.getBoundingClientRect();
+    w=rect.width||640;h=rect.height||610;
+    dpr=Math.min(window.devicePixelRatio||1,2);
+    canvas.width=Math.round(w*dpr);canvas.height=Math.round(h*dpr);
+    ctx.setTransform(dpr,0,0,dpr,0,0);
+    draw();
+  }
+  function draw() {
+    ctx.clearRect(0,0,w,h);
+    const sc=Math.min(w/11.6,h/12.0);
+    const spin=reducedMotion?-.17:(elapsed/PERIOD_MS)*TAU;
+    const pitch=reducedMotion?.14:.14+Math.sin(elapsed/6000)*.075;
+    const ca=Math.cos(spin),sa=Math.sin(spin),cp=Math.cos(pitch),sp=Math.sin(pitch);
+    const projected=[];
+    for(const p of points) {
+      const x=p.x*ca-p.z*sa,z=p.x*sa+p.z*ca;
+      const y=p.y*cp-z*sp,zz=p.y*sp+z*cp;
+      const perspective=9/(9-zz*.17);
+      projected.push({p,depth:zz,x:w*.5+x*sc*perspective,y:h*.46-y*sc*perspective});
+    }
+    projected.sort((a,b)=>a.depth-b.depth);
+    const fs=Math.max(6,Math.min(10.7,sc*.17));
+    ctx.textAlign='center';ctx.textBaseline='middle';
+    ctx.font=`${fs}px 'DM Mono', monospace`;
+    const glyphs='·.:+*#%@';
+    const blues=[[42,127,255],[28,108,255],[65,158,255],[24,95,245],[55,139,255],[92,177,255]];
+    for(const q of projected) {
+      const p=q.p;
+      if(p.type===0) {
+        const depth=Math.max(0,Math.min(1,(q.depth+4)/8));
+        const c=blues[p.flower];
+        const light=.61+depth*.52+p.lum*.18;
+        const r=Math.min(195,Math.round(c[0]*light+10));
+        const g=Math.min(245,Math.round(c[1]*light+13));
+        ctx.fillStyle=`rgba(${r},${g},255,${(.70+.29*depth).toFixed(2)})`;
+        const index=Math.max(1,Math.min(glyphs.length-1,Math.floor((p.lum*.7+depth*.3)*(glyphs.length-1))));
+        ctx.fillText(p.edge?'*':glyphs[index],q.x,q.y);
+      } else if(p.type===1||p.type===2) {
+        ctx.fillStyle=p.type===2?'#d9f6ff':'rgba(111,211,255,.96)';
+        ctx.fillText(p.type===2?'✳':'+',q.x,q.y);
+      } else if(p.type===5||p.type===6||p.type===7) {
+        ctx.fillStyle=p.type===7?'#e4f7ff':p.type===5?'#9bd9ff':'#67b7ff';
+        ctx.fillText(p.type===7?'@':p.type===5?'#':'*',q.x,q.y);
+      } else {
+        ctx.fillStyle=p.type===4?'rgba(63,166,247,.82)':'rgba(55,143,231,.80)';
+        ctx.fillText(p.type===4?'+':':',q.x,q.y);
+      }
+    }
+  }
+  // Rotación basada en tiempo real: una vuelta en 25 s incluso si bajan los FPS.
+  function animate(time) {
+    if(!visible||reducedMotion) return;
+    if(previousTime!==null) elapsed+=(Math.min(100,time-previousTime));
+    previousTime=time;
+    if(time-lastDraw>=40) {lastDraw=time;draw()}
+    raf=requestAnimationFrame(animate);
+  }
+  const observer=new IntersectionObserver(([entry])=>{
+    visible=entry.isIntersecting;
+    cancelAnimationFrame(raf);
+    previousTime=null;
+    if(visible&&!reducedMotion) raf=requestAnimationFrame(animate);
+  },{threshold:0});
+  observer.observe(canvas);
+  window.addEventListener('resize',resize,{passive:true});
+  document.fonts.ready.then(resize);
+  resize();
+})();
+</script>
+</body>
+</html>
+<script src="./script.js"></script>
